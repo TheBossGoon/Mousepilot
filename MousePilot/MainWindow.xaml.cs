@@ -142,5 +142,4 @@ public partial class MainWindow : Window
     [DllImport("user32.dll")] private static extern IntPtr CallNextHookEx(IntPtr hook, int code, IntPtr wParam, IntPtr lParam);
     [DllImport("kernel32.dll", CharSet = CharSet.Auto)] private static extern IntPtr GetModuleHandle(string? moduleName);
     [DllImport("user32.dll")] private static extern short GetAsyncKeyState(int key);
-    //Remélem Működik
 }
